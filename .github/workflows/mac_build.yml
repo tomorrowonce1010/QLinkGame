@@ -1,0 +1,44 @@
+name: Build macOS App (qmake)
+on: 
+  push:
+    branches: [ main, master ] # 当你提交到 main 或 master 分支时触发
+
+jobs:
+  build-mac:
+    runs-on: macos-13 # 使用 Intel 芯片的 Mac 云服务器（兼容性最好）
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # 1. 自动安装 Qt 环境（这里以 6.5.3 为例，你可以改成你自己的版本）
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v3
+        with:
+          version: '6.6.3'          # ⚠️改成你在 Windows 上用的 Qt 版本
+          host: 'mac'
+          target: 'desktop'
+          arch: 'clang_64'
+
+      # 2. 创建构建目录，并使用 qmake 生成 Makefile，最后进行编译
+      - name: Build App with qmake
+        run: |
+          mkdir build
+          cd build
+          qmake ../*.pro -spec macx-clang CONFIG+=release
+          make -j4
+
+      # 3. 使用 macdeployqt 补全依赖并打包成 .dmg
+      - name: Pack with macdeployqt
+        run: |
+          # 自动寻找编译出来的 .app 名字并执行打包
+          APP_PATH=$(ls -d build/*.app | head -n 1)
+          echo "Found App: $APP_PATH"
+          macdeployqt "$APP_PATH" -dmg
+
+      # 4. 把打包好的 .dmg 变成可以下载的网页附件
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: macOS-Executable-DMG
+          path: build/*.dmg

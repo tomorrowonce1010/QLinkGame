@@ -1,0 +1,57 @@
+<RCC>
+    <qresource prefix="/buffs">
+        <file>picture/dizzy.png</file>
+        <file>picture/freeze.png</file>
+        <file>picture/hint.png</file>
+        <file>picture/shuffle.png</file>
+        <file>picture/time.png</file>
+    </qresource>
+    <qresource prefix="/characters">
+        <file>picture/black_cat.png</file>
+        <file>picture/blackcat-lose.png</file>
+        <file>picture/blackcat-win.png</file>
+        <file>picture/cat.png</file>
+        <file>picture/choco_icecream.png</file>
+        <file>picture/chocoicecream-lose.png</file>
+        <file>picture/chocoicecream-win.png</file>
+        <file>picture/irasutoya.png</file>
+        <file>picture/irasutoya-lose.png</file>
+        <file>picture/irasutoya-win.png</file>
+        <file>picture/pinkcat-lose.png</file>
+        <file>picture/pinkcat-win.png</file>
+        <file>picture/snowman.png</file>
+        <file>picture/snowman-lose.png</file>
+        <file>picture/snowman-win.png</file>
+    </qresource>
+    <qresource prefix="/cubes">
+        <file>picture/1-mouse.jpg</file>
+        <file>picture/2-rabbit.jpg</file>
+        <file>picture/3-dog.jpg</file>
+        <file>picture/4-mouse.jpg</file>
+        <file>picture/5-UNO.jpg</file>
+        <file>picture/6-ghost.jpg</file>
+        <file>picture/7-smile.jpg</file>
+        <file>picture/8-cake.jpg</file>
+        <file>picture/9-luckymachine.jpg</file>
+        <file>picture/tomokazu.png</file>
+        <file>picture/yunju.png</file>
+        <file>picture/sock.png</file>
+        <file>picture/socks.png</file>
+        <file>picture/touzi.png</file>
+        <file>picture/tomodog.png</file>
+        <file>picture/yunjucat.png</file>
+        <file>picture/icecream.png</file>
+        <file>picture/noodles.png</file>
+    </qresource>
+    <qresource prefix="/fonts">
+        <file>font/PixeloidSans-Bold.ttf</file>
+    </qresource>
+    <qresource prefix="/pictures">
+        <file>picture/background1.jpg</file>
+        <file>picture/hellolinkgame.png</file>
+        <file>picture/decorateitem1.jpg</file>
+        <file>picture/background.jpg</file>
+        <file>picture/decorateitem2.jpg</file>
+        <file>picture/background2.jpg</file>
+    </qresource>
+</RCC>

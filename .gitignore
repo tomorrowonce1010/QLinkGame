@@ -1,0 +1,19 @@
+# 忽略所有叫 build 的文件夹
+build*/
+build/
+
+# 忽略 Qt Creator 自动生成的本地用户配置文件
+*.pro.user
+*.pro.user.*
+
+# 忽略编译产生的临时文件
+*.o
+*.obj
+*.moc
+*.moc.cpp
+*.a
+*.lib
+*.exe
+*.dll
+*.app
+*.dmg
