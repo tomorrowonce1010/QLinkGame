@@ -5,7 +5,7 @@ on:
 
 jobs:
   build-mac:
-    runs-on: macos-13 # 使用 Intel 芯片的 Mac 云服务器（兼容性最好）
+    runs-on: macos-14 # 使用 Intel 芯片的 Mac 云服务器（兼容性最好）
     
     steps:
       - name: Checkout code
